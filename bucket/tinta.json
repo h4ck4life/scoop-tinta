@@ -1,16 +1,16 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Lean keyboard-first text editor with Git and Markdown/Mermaid preview",
     "homepage": "https://github.com/h4ck4life/tinta",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/h4ck4life/tinta/releases/download/v0.1.4/tinta-windows-x64.zip",
-            "hash": "47ce54a29f4276e8702d414eb51b576e2957dd8974517112ae0e1cfd149ced03"
+            "url": "https://github.com/h4ck4life/tinta/releases/download/v0.1.5/tinta-windows-x64.zip",
+            "hash": "8a6ae3af2b63df794136094465aa27ef6685b9409cdd9fd47bd92407951361ce"
         },
         "arm64": {
-            "url": "https://github.com/h4ck4life/tinta/releases/download/v0.1.4/tinta-windows-arm64.zip",
-            "hash": "146ec3ba5b1e21a53270d95df1b0d80f93238249f23c5bf34fed462b8f288a38"
+            "url": "https://github.com/h4ck4life/tinta/releases/download/v0.1.5/tinta-windows-arm64.zip",
+            "hash": "be686c145e054781d0ac7ba80d03002e552574971627a6866947fd5cf103ace9"
         }
     },
     "bin": "tinta.exe",
